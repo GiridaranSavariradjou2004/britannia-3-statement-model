@@ -31,6 +31,4 @@ This project is for educational and financial modelling demonstration purposes o
 
 Historical financial inputs for FY22–FY25 require further line-by-line verification against the company's annual reports. Please consider this limitation when interpreting the model.
 
-## AI Assistance
-
 AI tools were used to assist with the development and documentation of this project. The model should be independently reviewed and verified before being used for professional or investment decisions.
